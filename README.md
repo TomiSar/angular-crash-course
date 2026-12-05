@@ -1,5 +1,19 @@
 # AngularCourse
 
+## Content
+
+JSON-Server Setup
+Angular HTTP Client
+Fetching Tasks
+Deleting Tasks
+Toggle Reminder
+Add Task Component
+Forms Module & ngModel
+Submit & Create Task
+Toggle Button & UI Service
+Angular Router
+Limit Component to Route
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.6.
 
 ## Development server
